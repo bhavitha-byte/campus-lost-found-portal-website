@@ -1,0 +1,17 @@
+{
+  "name": "lost-found-campus-portal",
+  "version": "1.0.0",
+  "description": "Lost and Found Campus Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "^5.1.0",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "mongoose": "^8.0.3"
+  }
+}
